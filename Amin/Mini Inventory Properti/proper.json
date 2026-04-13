@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1775095441,
+        "name": "kuningannnnnn",
+        "gambar": "https://sample-files.com/downloads/images/jpg/landscape_hires_4000x2667_6.83mb.jpg",
+        "kategori": "Rumah",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1775095461,
+        "name": "citraland",
+        "gambar": "https://sample-files.com/downloads/images/jpg/landscape_hires_4000x2667_6.83mb.jpg",
+        "kategori": "Ruko",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1775095501,
+        "name": "PIK",
+        "gambar": "https://sample-files.com/downloads/images/jpg/landscape_hires_4000x2667_6.83mb.jpg",
+        "kategori": "Rumah",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1775095510,
+        "name": "PIK2",
+        "gambar": "https://sample-files.com/downloads/images/jpg/landscape_hires_4000x2667_6.83mb.jpg",
+        "kategori": "Tanah",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1775095539,
+        "name": "Greece Land",
+        "gambar": "https://sample-files.com/downloads/images/jpg/landscape_hires_4000x2667_6.83mb.jpg",
+        "kategori": "Tanah",
+        "status": "Terjual"
+    },
+    {
+        "id": 1775095568,
+        "name": "PIK 2",
+        "gambar": "https://sample-files.com/downloads/images/jpg/landscape_hires_4000x2667_6.83mb.jpg",
+        "kategori": "Rumah",
+        "status": "Terjual"
+    },
+    {
+        "id": 1775095881,
+        "name": "PIK 3",
+        "gambar": "https://sample-files.com/downloads/images/jpg/landscape_hires_4000x2667_6.83mb.jpg",
+        "kategori": "Tanah",
+        "status": "Tersedia"
+    },
+    {
+        "id": 1775099300,
+        "name": "Pim Pim",
+        "gambar": "https://sample-files.com/downloads/images/jpg/landscape_hires_4000x2667_6.83mb.jpg",
+        "kategori": "Tanah",
+        "status": "Tersedia"
+    }
+]
